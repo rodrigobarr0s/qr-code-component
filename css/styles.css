@@ -1,0 +1,77 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --white: hsl(0, 0%, 100%);
+  --slate300: hsl(212, 45%, 89%);
+  --slate500: hsl(216, 15%, 48%);
+  --slate900: hsl(218, 44%, 22%);
+  --font-outfit: "Outfit", sans-serif;
+}
+
+body {
+  background-color: var(--slate300);
+  font-family: var(--font-outfit);
+  font-weight: 400;
+}
+
+.container {
+  width: max-content;
+  height: max-content;
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.card {
+  background-color: white;
+  color: var(--slate900);
+  width: 320px;
+  height: 499px;
+  padding: 16px 16px 40px 16px;
+  border-radius: 20px;
+  box-shadow: 0 25px 25px rgba(0, 0, 0, 4.77%);
+}
+
+.card__img {
+  aspect-ratio: 1 / 1;
+  width: 288px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.card > :where(h1, p) {
+  text-align: center;
+  padding-inline: 16px;
+}
+
+.card > h1 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.card > p {
+  font-size: 15px;
+  color: var(--slate500);
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
