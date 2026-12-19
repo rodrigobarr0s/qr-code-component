@@ -44,6 +44,8 @@ I practiced using semantic HTML elements such as `main`, `h1`, and `footer`, as 
 
 I also learned how to use Flexbox to organize elements and CSS positioning techniques to center a component on the page.
 
+One challenge I faced was centering the card on the page while keeping the footer below it. I used absolute positioning and Flexbox to achieve the desired layout.
+
 One thing I particularly enjoyed was working with CSS custom properties to organize colors and font settings, making the stylesheet easier to maintain.
 
 Here is an example of how I used CSS variables:
